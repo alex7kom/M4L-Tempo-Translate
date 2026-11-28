@@ -2,6 +2,8 @@
 
 A Max for Live device that converts BPM into note lengths (ms) or frequencies (Hz) and automatically applies those values to parameters on other devices.
 
+**[Download](https://github.com/alex7kom/M4L-Tempo-Translate/releases/download/1.0/Tempo.Translate.1.0.zip)**
+
 ## Why it is useful
 
 Many devices have parameters specified in ms or Hz, but often it makes more sense to sync these parameters to your project's tempo. A common example is Limiter: its Release param is in ms and syncing it to a specific note length often sounds cleaner. Usually you have to calculate the value manually and remember to update it every time you change the project tempo.
